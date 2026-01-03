@@ -1,1 +1,3 @@
-# Smart-Task-Manager-API
+# Smart Task Manager API
+
+Backend project using Node.js, Express & MongoDB.
